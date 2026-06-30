@@ -1,0 +1,269 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars Finder</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+
+    /* Card Hover Effect */
+    .card{
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-10px);
+        box-shadow:0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    /* Button Hover Effect */
+    .btn{
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        transform:scale(1.05);
+    }
+
+</style>
+
+</head>
+
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <!-- Website Logo -->
+            <a class="navbar-brand fw-bold" href="{% url 'home' %}">
+                🚗 Cars Finder
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'home' %}">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'roadster' %}">
+                            Tesla Roadster
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'cyberster' %}">
+                            MG Cyberster
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container mt-5">
+
+        <!-- Hero Section -->
+        <div class="text-center">
+
+            <h1 class="display-3 text-primary fw-bold">
+                🚗 Cars Finder
+            </h1>
+
+            <p class="lead text-secondary">
+                Find information about amazing sports cars.
+            </p>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Car Cards -->
+        <div class="row">
+
+            <!-- Tesla Card -->
+            <div class="col-md-6 mb-4">
+
+                <div class="card shadow h-100">
+
+                    <img src="{% static 'images/roadster1.jpeg' %}"
+                         class="card-img-top"
+                         alt="Tesla Roadster">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="text-danger">
+                            Tesla Roadster
+                        </h3>
+
+                        <p>
+                            Tesla's all-electric hypercar with incredible acceleration,
+                            futuristic design and a claimed range of over 600 miles.
+                        </p>
+
+                        <a href="{% url 'roadster' %}"
+                           class="btn btn-danger">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MG Card -->
+            <div class="col-md-6 mb-4">
+
+                <div class="card shadow h-100">
+
+                    <img src="{% static 'images/cyberster.png' %}"
+                         class="card-img-top"
+                         alt="MG Cyberster">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="text-success">
+                            MG Cyberster
+                        </h3>
+
+                        <p>
+                            A futuristic electric convertible featuring scissor doors,
+                            dual motors and thrilling performance.
+                        </p>
+
+                        <a href="{% url 'cyberster' %}"
+                           class="btn btn-success">
+
+                            View Details
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- Comparison Table -->
+        <div class="mt-5">
+
+            <h2 class="text-center mb-4">
+                Car Comparison
+            </h2>
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-striped table-hover text-center">
+
+                    <!-- Table Heading -->
+                    <thead class="table-dark">
+
+                        <tr>
+                            <th>Feature</th>
+                            <th>Tesla Roadster</th>
+                            <th>MG Cyberster</th>
+                        </tr>
+
+                    </thead>
+
+                    <!-- Table Body -->
+                    <tbody>
+
+                        <tr>
+                            <td>Power</td>
+                            <td>1000+ hp</td>
+                            <td>510 PS</td>
+                        </tr>
+
+                        <tr>
+                            <td>0–100 km/h</td>
+                            <td>≈ 2.1 sec</td>
+                            <td>3.2 sec</td>
+                        </tr>
+
+                        <tr>
+                            <td>Top Speed</td>
+                            <td>400+ km/h</td>
+                            <td>200 km/h</td>
+                        </tr>
+
+                        <tr>
+                            <td>Range</td>
+                            <td>1000 km (Claimed)</td>
+                            <td>400–580 km</td>
+                        </tr>
+
+                        <tr>
+                            <td>Battery</td>
+                            <td>200 kWh</td>
+                            <td>77 kWh</td>
+                        </tr>
+
+                        <tr>
+                            <td>Drive Type</td>
+                            <td>All-Wheel Drive</td>
+                            <td>All-Wheel Drive</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+
+        <h4>🚗 Cars Finder</h4>
+
+        <p>
+            Discover the world's most exciting sports cars.
+        </p>
+
+        <p class="mb-0">
+            © 2026 Cars Finder | Made with Django & Bootstrap
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG Cyberster</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+        <h1 class="display-3 fw-bold text-success">
+            ⚡ MG Cyberster
+        </h1>
+
+        <p class="lead">
+            <strong>{{ product }}</strong> is now available in
+            <span class="text-primary">{{ place }}</span>.
+        </p>
+    </div>
+
+    <!-- Overview -->
+    <div class="card shadow-lg mb-5">
+        <img src="{% static 'images/car.jpg' %}" class="card-img-top img-fluid" alt="MG Cyberster">
+
+        <div class="card-body">
+            <h2 class="text-success mb-3">An Overview of MG Cyberster</h2>
+
+            <p class="text-secondary">
+                The MG Cyberster is a striking all-electric convertible sports car that
+                combines classic roadster styling with cutting-edge EV technology.
+                Powered by a 77 kWh battery and a dual-motor all-wheel-drive system,
+                it produces 510 PS and 725 Nm of torque.
+                It accelerates from 0–100 km/h in just 3.2 seconds while featuring
+                dramatic electrically operated scissor doors and a soft-top roof.
+            </p>
+        </div>
+    </div>
+
+    <!-- Design -->
+    <div class="card shadow-lg mb-5">
+        <img src="{% static 'images/cyberster.png' %}" class="card-img-top img-fluid" alt="MG Cyberster Design">
+
+        <div class="card-body text-center">
+            <h3 class="text-success">Futuristic Design</h3>
+
+            <p class="text-secondary">
+                The Cyberster combines elegant curves with aggressive styling,
+                giving it the appearance of a modern supercar.
+            </p>
+        </div>
+    </div>
+
+    <!-- Battery -->
+    <div class="card shadow-lg mb-5">
+        <img src="{% static 'images/engine.jpg' %}" class="card-img-top img-fluid" alt="Battery">
+
+        <div class="card-body">
+
+            <h2 class="text-success mb-3">Engine & Battery</h2>
+
+            <p class="text-secondary">
+                The Cyberster uses two electric motors producing
+                510 PS and 725 Nm of instant torque.
+
+                A 77 kWh lithium-ion battery provides approximately
+                400–580 km of driving range.
+
+                DC fast charging up to 144 kW allows charging from
+                10% to 80% in around 40 minutes, while an
+                11 kW AC charger fully charges the battery overnight.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Video -->
+    <div class="card shadow-lg mb-5">
+
+        <div class="card-body">
+
+            <h2 class="text-success text-center mb-4">
+                MG Cyberster Video
+            </h2>
+
+            <video class="w-100 rounded" controls>
+                <source src="{% static 'videos/cyberster.mp4' %}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <div class="text-center">
+
+        <a href="{% url 'home' %}" class="btn btn-primary btn-lg m-2">
+            🏠 Home
+        </a>
+
+        <a href="{% url 'roadster' %}" class="btn btn-danger btn-lg m-2">
+            🚗 Tesla Roadster
+        </a>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

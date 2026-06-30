@@ -1,0 +1,100 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla Roadster</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1 class="display-3 fw-bold text-danger">
+            🚗 Tesla Roadster
+        </h1>
+
+        <p class="lead">
+            <strong>{{ product }}</strong> is now available in
+            <span class="text-primary">{{ place }}</span>.
+        </p>
+    </div>
+
+    <div class="card shadow-lg mb-5">
+        <img src="{% static 'images/roadster1.jpeg' %}"
+             class="card-img-top img-fluid"
+             alt="Tesla Roadster">
+
+        <div class="card-body">
+            <h2 class="text-danger mb-3">
+                About Tesla Roadster
+            </h2>
+
+            <p class="text-secondary">
+                The Tesla Roadster’s exterior reads like a manifesto carved in motion, a silhouette that turns aspiration into aerodynamics. From the first glance, the low, predatory stance announces intent: a sculpted nose that seems to slice the air before it even moves, flowing into a continuous canopy that merges windshield and roof into one unbroken glass arc.
+
+                The proportions are pure theatre — wide haunches stretched over massive rear wheels, a cabin pushed forward like a sprinter in the blocks, and a vanishingly thin front overhang that dares physics to keep up.
+
+                Every panel looks tensioned, with razor-thin LED lighting, flush door handles, and clean aerodynamic surfaces that highlight its electric nature.
+
+                Even standing still, the carbon-fiber accents, seamless glass, and aggressive diffuser communicate one thing: the future has arrived.
+            </p>
+        </div>
+    </div>
+
+    <div class="card shadow-lg mb-5">
+        <img src="{% static 'images/roadster2.jpeg' %}"
+             class="card-img-top img-fluid"
+             alt="Tesla Roadster Rear">
+
+        <div class="card-body">
+            <h2 class="text-danger mb-3">
+                Powertrain & Performance
+            </h2>
+
+            <p class="text-secondary">
+                The Tesla Roadster features a tri-motor all-wheel-drive system with one
+                motor at the front and two at the rear.
+
+                Tesla claims over 10,000 Nm of wheel torque, a 0–60 mph time of just
+                1.9 seconds, 0–100 mph in 4.2 seconds, and a top speed exceeding
+                250 mph.
+
+                A massive 200 kWh battery delivers an estimated range of 620 miles,
+                while instant electric torque and torque vectoring provide breathtaking
+                acceleration and exceptional cornering performance.
+            </p>
+        </div>
+    </div>
+
+    <div class="card shadow-lg mb-5">
+        <div class="card-body">
+
+            <h2 class="text-danger text-center mb-4">
+                Roadster Video
+            </h2>
+
+            <video class="w-100 rounded" controls>
+                <source src="{% static 'videos/roadster.mp4' %}" type="video/mp4">
+            </video>
+
+        </div>
+    </div>
+
+    <div class="text-center">
+        <a href="{% url 'cyberster' %}" class="btn btn-dark btn-lg">
+            View MG Cyberster →
+        </a>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
